@@ -2,7 +2,10 @@
 
 Live at https://nextcustomer.pages.dev. (The repository is still named `starterkit`, the app's earlier working name.)
 
-One file: `index.html` (about 415 KB). No login, database, tracking, AI, paid APIs, or outside requests. The fonts are built into the file, so the page works the same on every phone and never loads anything from another server.
+One file: `index.html` (about 474 KB, the 2027 edition). No login, database, tracking, AI, paid APIs, or outside requests. The fonts are built into the file, so the page works the same on every phone and never loads anything from another server.
+
+## 2027 edition
+Adds six seasonal and goal campaigns (each with an optional confirmed date or fact that flows into captions and messages), three illustrated print templates (Coffee, Citrus, Bloom) shown in an **Explore templates** gallery, a headline font choice, and **Download all** as a ZIP made on the phone (post, story, before/after when used, and `textos.txt`/`texts.txt`). Everything below still applies, and nothing is sent anywhere.
 
 ## What an owner gets
 - **Post (1080 × 1350 PNG)** in 4 styles (Editorial, Poster, Grid and Luxury Editorial), with 5 color sets, an editable headline and call to action, and their own logo or photo if they add one.
@@ -28,6 +31,8 @@ One file: `index.html` (about 415 KB). No login, database, tracking, AI, paid AP
 6. On **Bio**, **Messages** and **Week 1**, tap **Copy** and paste wherever you need it. Fill in anything shown in [brackets] before you send.
 
 Your details are saved only on this phone, so the kit is still there when you come back. **Clear my info** at the bottom of the page erases it (tap twice).
+
+**If the page opens with empty boxes or a "can't start in this viewer" notice:** the file was opened in Android's HTML Viewer, a file-manager or email preview, or a very old browser. These viewers block the app's JavaScript. Open https://nextcustomer.pages.dev in Chrome instead, or for a downloaded file choose *Open with → Chrome*. The notice says this in English and Spanish and links to ENM Studio. From the features it uses, the page needs Chrome or Android System WebView 69 or newer to start, and 76 or newer for **Download all**. This was checked by code analysis, not on old phones.
 
 ## Tests
 Open the page with `#selftest` at the end of the address, for example `https://your-site.pages.dev/#selftest`. It runs 40 checks in your phone's browser and lists pass or fail for each:
@@ -63,7 +68,17 @@ Open the page with `#selftest` at the end of the address, for example `https://y
 
 Latest automated run: 31/31 built-in self-tests and 70/70 headless checks pass (`qa/run-checks.cjs` in Chromium at 320, 360 and 412px, English and Spanish). The headless checks cover the full owner flow with the Luxury style: pick it, edit, save both images, upload a photo and two logos, and reload. They also confirm that the other styles are pixel-identical to the previous version. An earlier pass, before Luxury was added, also covered the full flow in desktop Chrome at phone sizes: fill in the form, try all 3 styles, save, upload a photo and a logo (each was detected correctly), switch to Spanish, use every tab, reload, and confirm the details persist. Sharing to installed Android apps and real camera uploads still require manual phone testing.
 
+Release run, 2027 edition (14 Dec 2026, headless Chromium with Android phone emulation):
+- `qa/run-checks.cjs`: 170/170 against the reviewed 2027 build as baseline. All graphics are pixel-identical and all copy is identical.
+- Against the previous production page: 168/170. The 2 differences are the intended About opener and Day 6 wording changes.
+- `#selftest`: 40/40.
+- `qa/owner-flow.cjs`: 75/75 (25 checks on each of Pixel 7, Galaxy S24 and Galaxy S9+).
+- `qa/android-startup.cjs`: 10/10 over http and file://.
+- 144 campaign combinations make complete copy, and 2,016 renders across 7 styles × post/story all succeed.
+
 Developer checks (optional, on a computer with Node and Playwright):
+- `node qa/android-startup.cjs` opens the page the ways an Android phone can fail: JavaScript off, blocked storage, older WebView APIs missing, an error during startup. Each must either start the app or show the bilingual notice, never an empty form. `--file` opens it as a file, and `--url` checks a deployed copy.
+- `node qa/owner-flow.cjs` runs the 2027 owner workflow on three emulated Android phones: templates, Citrus, Spanish, a campaign with a date, edits that survive a reload, Copy, the ZIP (CRCs, PNG sizes, texts), photo and before/after, the three weekly goals, English, the ENM Studio link and the two-tap clear. `--url` checks a deployed copy.
 - `node qa/run-checks.cjs` runs the self-test plus the real owner flow, uploads and exports in headless Chromium.
 - `node qa/contact-sheet.cjs` redraws the review sheets.
 - `node qa/phone-view.cjs` exports a sample post and story through the app and shows them at real phone width.
@@ -88,6 +103,13 @@ The graphics styles are the drawing functions `tEditorial`, `tPoster`, `tGrid` a
 
 ## Real Android launch gate
 Before sharing publicly: run `#selftest` in Android Chrome, export and open a post and Story, test sharing/cancel/fallback with installed apps, upload gallery and camera images, review Spanish outputs, confirm settings survive reopening Chrome, test the before/after layout, try the Luxury style with a real photo and a real logo, and pick each goal and read its Week 1 in both languages.
+
+## Rollback
+Production is the `main` branch, deployed by Cloudflare Pages. The page before the 2027 edition is tagged `pre-2027-production` (commit c8ed869).
+
+To roll back, use either of these:
+- In Cloudflare, go to **Workers & Pages → nextcustomer → Deployments**, open the previous production deployment and choose **Rollback to this deployment**. This takes effect at once and needs no Git change.
+- Revert the 2027 merge commit on `main`.
 
 ## Known limits
 - Some Samsung phones save photos as HEIC, which Chrome can't open. The app shows a message asking for a JPG or PNG.

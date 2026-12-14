@@ -1,0 +1,458 @@
+{
+ "url": null,
+ "chromium": "158.0.8127.88",
+ "pass": 75,
+ "total": 75,
+ "results": [
+  {
+   "device": "Pixel 7",
+   "n": "Startup: app visible, fallback hidden, text filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Templates gallery opens",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Citrus picked from gallery",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Spanish UI",
+   "pass": true,
+   "info": "Su negocio,\nlisto para publicar."
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Kit screen opens with campaign",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Post and story drawn",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Reload keeps ES, campaign, fact, headline, palette, font, Citrus",
+   "pass": true,
+   "info": "{\"lang\":\"es\",\"c\":\"wellness\",\"tpl\":5,\"pal\":2,\"type\":\"classic\"}"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Restored form fields after reload",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Caption carries the confirmed date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Mensajes filled (incl. date)",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Copy puts message text on clipboard",
+   "pass": true,
+   "info": "Hola. Le escribo de Estudio Naranjo. ¿Cómo le gustaría dedic"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Semana 1 filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "ZIP: CRCs valid, textos.txt + post + story",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "ZIP: PNG sizes 1080×1350 and 1080×1920",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "ZIP: textos.txt is UTF-8 with name and date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Save image: post 1080×1350, story 1080×1920",
+   "pass": true,
+   "info": "1080,1350 1080,1920"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Photo + before/after ZIP includes before-after.png",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png,estudio-naranjo-before-after.png"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "De uso diario shows 3 weekly goals",
+   "pass": true,
+   "info": "sell,proof,brand"
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Each goal gives its own Week 1",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Switch back to English",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "ENM Studio mailto link present and labelled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "First tap only arms clear",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "Second tap clears saved data (no name, facts, headline or image left)",
+   "pass": true,
+   "info": "{\"campaign\":\"\",\"facts\":{},\"type\":\"\",\"color\":\"#ee6937\",\"lang\":\"en\",\"name\":\"\",\"service\":\"\",\"other\":\"\",\"area\":\"\",\"desc\":\"\",\"phone\":\"\",\"handle\":\"\",\"web\":\"\",\"email\":\"\",\"owner\":\"\",\"customer\":\"\",\"review\":\"\","
+  },
+  {
+   "device": "Pixel 7",
+   "n": "After clear + reload: empty setup",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Pixel 7",
+   "n": "No page errors, no outside requests",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Startup: app visible, fallback hidden, text filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Templates gallery opens",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Citrus picked from gallery",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Spanish UI",
+   "pass": true,
+   "info": "Su negocio,\nlisto para publicar."
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Kit screen opens with campaign",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Post and story drawn",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Reload keeps ES, campaign, fact, headline, palette, font, Citrus",
+   "pass": true,
+   "info": "{\"lang\":\"es\",\"c\":\"wellness\",\"tpl\":5,\"pal\":2,\"type\":\"classic\"}"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Restored form fields after reload",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Caption carries the confirmed date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Mensajes filled (incl. date)",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Copy puts message text on clipboard",
+   "pass": true,
+   "info": "Hola. Le escribo de Estudio Naranjo. ¿Cómo le gustaría dedic"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Semana 1 filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "ZIP: CRCs valid, textos.txt + post + story",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "ZIP: PNG sizes 1080×1350 and 1080×1920",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "ZIP: textos.txt is UTF-8 with name and date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Save image: post 1080×1350, story 1080×1920",
+   "pass": true,
+   "info": "1080,1350 1080,1920"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Photo + before/after ZIP includes before-after.png",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png,estudio-naranjo-before-after.png"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "De uso diario shows 3 weekly goals",
+   "pass": true,
+   "info": "sell,proof,brand"
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Each goal gives its own Week 1",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Switch back to English",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "ENM Studio mailto link present and labelled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "First tap only arms clear",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "Second tap clears saved data (no name, facts, headline or image left)",
+   "pass": true,
+   "info": "{\"campaign\":\"\",\"facts\":{},\"type\":\"\",\"color\":\"#ee6937\",\"lang\":\"en\",\"name\":\"\",\"service\":\"\",\"other\":\"\",\"area\":\"\",\"desc\":\"\",\"phone\":\"\",\"handle\":\"\",\"web\":\"\",\"email\":\"\",\"owner\":\"\",\"customer\":\"\",\"review\":\"\","
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "After clear + reload: empty setup",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S24",
+   "n": "No page errors, no outside requests",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Startup: app visible, fallback hidden, text filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Templates gallery opens",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Citrus picked from gallery",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Spanish UI",
+   "pass": true,
+   "info": "Su negocio,\nlisto para publicar."
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Kit screen opens with campaign",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Post and story drawn",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Reload keeps ES, campaign, fact, headline, palette, font, Citrus",
+   "pass": true,
+   "info": "{\"lang\":\"es\",\"c\":\"wellness\",\"tpl\":5,\"pal\":2,\"type\":\"classic\"}"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Restored form fields after reload",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Caption carries the confirmed date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Mensajes filled (incl. date)",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Copy puts message text on clipboard",
+   "pass": true,
+   "info": "Hola. Le escribo de Estudio Naranjo. ¿Cómo le gustaría dedic"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Semana 1 filled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "ZIP: CRCs valid, textos.txt + post + story",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "ZIP: PNG sizes 1080×1350 and 1080×1920",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "ZIP: textos.txt is UTF-8 with name and date",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Save image: post 1080×1350, story 1080×1920",
+   "pass": true,
+   "info": "1080,1350 1080,1920"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Photo + before/after ZIP includes before-after.png",
+   "pass": true,
+   "info": "textos.txt,estudio-naranjo-post-citrus.png,estudio-naranjo-story-citrus.png,estudio-naranjo-before-after.png"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "De uso diario shows 3 weekly goals",
+   "pass": true,
+   "info": "sell,proof,brand"
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Each goal gives its own Week 1",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Switch back to English",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "ENM Studio mailto link present and labelled",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "First tap only arms clear",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "Second tap clears saved data (no name, facts, headline or image left)",
+   "pass": true,
+   "info": "{\"campaign\":\"\",\"facts\":{},\"type\":\"\",\"color\":\"#ee6937\",\"lang\":\"en\",\"name\":\"\",\"service\":\"\",\"other\":\"\",\"area\":\"\",\"desc\":\"\",\"phone\":\"\",\"handle\":\"\",\"web\":\"\",\"email\":\"\",\"owner\":\"\",\"customer\":\"\",\"review\":\"\","
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "After clear + reload: empty setup",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "device": "Galaxy S9+",
+   "n": "No page errors, no outside requests",
+   "pass": true,
+   "info": ""
+  }
+ ]
+}
