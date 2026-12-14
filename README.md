@@ -105,7 +105,7 @@ The graphics styles are the drawing functions `tEditorial`, `tPoster`, `tGrid` a
 Before sharing publicly: run `#selftest` in Android Chrome, export and open a post and Story, test sharing/cancel/fallback with installed apps, upload gallery and camera images, review Spanish outputs, confirm settings survive reopening Chrome, test the before/after layout, try the Luxury style with a real photo and a real logo, and pick each goal and read its Week 1 in both languages.
 
 ## Rollback
-Production is the `main` branch, deployed by Cloudflare Pages. The page before the 2027 edition is tagged `pre-2027-production` (commit c8ed869).
+Production is the `main` branch, deployed by Cloudflare Pages. The last production commit before the 2027 edition is c8ed869.
 
 To roll back, use either of these:
 - In Cloudflare, go to **Workers & Pages → nextcustomer → Deployments**, open the previous production deployment and choose **Rollback to this deployment**. This takes effect at once and needs no Git change.
