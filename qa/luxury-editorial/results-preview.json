@@ -1,29 +1,34 @@
 {
-  "url": "https://claude-happy-hawking-061jpq.nextcustomer.pages.dev",
+  "url": "https://3145ceea.nextcustomer.pages.dev",
   "page": {
-    "bytes": 376070,
+    "bytes": 474023,
     "fonts": 7
   },
-  "chromium": "153.0.8010.12",
+  "chromium": "158.0.8127.88",
   "renderMs": {
-    "editorial": 4.2,
-    "poster": 4,
-    "grid": 8.4,
-    "luxury": 8.7
+    "editorial": 5.1,
+    "poster": 4.7,
+    "grid": 9.2,
+    "luxury": 9.3
   },
   "baseline": null,
-  "passed": 70,
-  "total": 70,
+  "passed": 168,
+  "total": 168,
   "results": [
     {
-      "name": "Deployed copy · https://claude-happy-hawking-061jpq.nextcustomer.pages.dev answers 200 with the production headers",
+      "name": "Deployed copy · https://3145ceea.nextcustomer.pages.dev answers 200 with the production headers",
       "pass": true,
       "info": "200 text/html; charset=utf-8"
     },
     {
       "name": "Deployed copy · serves the same index.html as this checkout",
       "pass": true,
-      "info": "376070 bytes"
+      "info": "474023 bytes"
+    },
+    {
+      "name": "Static · no outside resources or network APIs in index.html (fetch, XHR, sockets, beacons, imports, remote src/href), 7 embedded fonts, page policy unchanged",
+      "pass": true,
+      "info": "none found; 474023 bytes"
     },
     {
       "name": "#selftest · UI text: Spanish covers every English string",
@@ -96,6 +101,41 @@
       "info": ""
     },
     {
+      "name": "#selftest · Goals · three goals named in EN and ES (Sell now / Conseguir clientes, Show proof / Mostrar mi trabajo, Build brand / Darme a conocer), each with its own headline and call-to-action ideas",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · every goal × service × EN/ES × full/minimal details (72 combinations) makes 7 complete ideas, none repeated, with no broken blanks",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · the three plans are really different: no idea, how-to or caption shared between goals or copied from the general plan, and each mixes at least 5 kinds of post",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · honest copy: no invented discounts, prices, urgency, testimonials, results, ratings or credentials (EN/ES); customer words appear only as [blanks]",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · Spanish speaks as usted, writes “del”/“al” (never “de el”), and typed-in services of any gender or number never sit next to an article or adjective that would have to agree (EN never says “a real estate”)",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · the graphics headline and call to action follow the goal, but anything the owner typed stays; bio, about and messages are the same for every goal",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · with no goal (or a saved value this version doesn't know) the kit is exactly the original: same Week 1, headline, call to action, bio and messages",
+      "pass": true,
+      "info": ""
+    },
+    {
       "name": "#selftest · Privacy: page policy blocks every network request",
       "pass": true,
       "info": ""
@@ -156,6 +196,16 @@
       "info": ""
     },
     {
+      "name": "#selftest · Goals · graphics: every goal headline and call to action is drawn in full and inside the safe area in all 4 styles (goal × service × EN/ES × style; post or story; no image, photo or logo; very long details)",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "#selftest · Goals · Luxury: every goal headline breaks naturally (EN/ES, post and story, with and without a photo): no short word alone at the end, no line ending in “the”, “your”, “la”, “su”…",
+      "pass": true,
+      "info": ""
+    },
+    {
       "name": "#selftest · Regression · Before & after: empty, side-by-side and stacked layouts, EN/ES, inside the frame, exports a 1080 × 1350 PNG",
       "pass": true,
       "info": ""
@@ -188,7 +238,7 @@
     {
       "name": "UI 320px EN · picker lists Editorial,Poster,Grid,Luxury, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 67.8/67.8/67.8/67.8px"
+      "info": "columns 67.5/67.5/67.5/67.5px"
     },
     {
       "name": "UI 320px EN · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -213,7 +263,7 @@
     {
       "name": "UI 320px ES · picker lists Editorial,Cartel,Cuadrícula,Lujo, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 67.8/67.8/67.8/67.8px"
+      "info": "columns 67.5/67.5/67.5/67.5px"
     },
     {
       "name": "UI 320px ES · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -238,7 +288,7 @@
     {
       "name": "UI 360px EN · picker lists Editorial,Poster,Grid,Luxury, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 73.3/73.3/73.3/73.3px"
+      "info": "columns 76.7/76.7/76.7/76.7px"
     },
     {
       "name": "UI 360px EN · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -263,7 +313,7 @@
     {
       "name": "UI 360px ES · picker lists Editorial,Cartel,Cuadrícula,Lujo, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 73.3/73.3/73.3/73.3px"
+      "info": "columns 76.7/76.7/76.7/76.7px"
     },
     {
       "name": "UI 360px ES · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -288,7 +338,7 @@
     {
       "name": "UI 412px EN · picker lists Editorial,Poster,Grid,Luxury, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 86.3/86.3/86.3/86.3px"
+      "info": "columns 86.2/86.2/86.2/86.2px"
     },
     {
       "name": "UI 412px EN · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -313,7 +363,7 @@
     {
       "name": "UI 412px ES · picker lists Editorial,Cartel,Cuadrícula,Lujo, Luxury selected, equal columns, labels not clipped, no sideways scroll",
       "pass": true,
-      "info": "columns 86.3/86.3/86.3/86.3px"
+      "info": "columns 86.2/86.2/86.2/86.2px"
     },
     {
       "name": "UI 412px ES · Save image (post) downloads a real 1080 × 1350 PNG named …-post-luxury.png",
@@ -334,6 +384,446 @@
       "name": "UI 412px ES · no page errors, no outside requests",
       "pass": true,
       "info": ""
+    },
+    {
+      "name": "Goals 320px EN · selector shows Sell now,Show proof,Build brand: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "92 × 48 px, 13px text"
+    },
+    {
+      "name": "Goals 320px EN · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Introduce yourself"
+    },
+    {
+      "name": "Goals 320px EN · tap \"Sell now\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Spotlight one service · “Local services: tell us what you need.” · Ask for your quote"
+    },
+    {
+      "name": "Goals 320px EN · tap \"Show proof\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "One finished job · “See the work before you book.” · Ask to see more of our work"
+    },
+    {
+      "name": "Goals 320px EN · tap \"Build brand\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Who's behind the business · “Hi, neighbors. Nice to meet you.” · Follow for more tips"
+    },
+    {
+      "name": "Goals 320px EN · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px EN · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Week 1 updated. What you typed stays."
+    },
+    {
+      "name": "Goals 320px EN · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Book an appointment"
+    },
+    {
+      "name": "Goals 320px EN · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 320px EN · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 320px EN · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Ask about [service] in Glendora. It includes [what's include"
+    },
+    {
+      "name": "Goals 320px EN · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px EN · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px EN · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px ES · selector shows Conseguir clientes,Mostrar mi trabajo,Darme a conocer: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "92 × 51 px, 13px text"
+    },
+    {
+      "name": "Goals 320px ES · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Preséntese"
+    },
+    {
+      "name": "Goals 320px ES · tap \"Conseguir clientes\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Destaque un servicio · “Servicios locales: díganos qué necesita.” · Pida su cotización"
+    },
+    {
+      "name": "Goals 320px ES · tap \"Mostrar mi trabajo\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Un trabajo terminado · “Vea el trabajo antes de agendar.” · Pida ver más de nuestro trabajo"
+    },
+    {
+      "name": "Goals 320px ES · tap \"Darme a conocer\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Quién está detrás del negocio · “Hola, vecinos. Mucho gusto.” · Síganos para más consejos"
+    },
+    {
+      "name": "Goals 320px ES · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px ES · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Semana 1 actualizada. Su texto no cambia."
+    },
+    {
+      "name": "Goals 320px ES · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Agende su cita"
+    },
+    {
+      "name": "Goals 320px ES · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 320px ES · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 320px ES · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Pregunte por [servicio] en Glendora. Incluye [qué incluye]. "
+    },
+    {
+      "name": "Goals 320px ES · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px ES · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 320px ES · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px EN · selector shows Sell now,Show proof,Build brand: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "104.3 × 48 px, 13px text"
+    },
+    {
+      "name": "Goals 360px EN · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Introduce yourself"
+    },
+    {
+      "name": "Goals 360px EN · tap \"Sell now\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Spotlight one service · “Local services: tell us what you need.” · Ask for your quote"
+    },
+    {
+      "name": "Goals 360px EN · tap \"Show proof\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "One finished job · “See the work before you book.” · Ask to see more of our work"
+    },
+    {
+      "name": "Goals 360px EN · tap \"Build brand\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Who's behind the business · “Hi, neighbors. Nice to meet you.” · Follow for more tips"
+    },
+    {
+      "name": "Goals 360px EN · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px EN · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Week 1 updated. What you typed stays."
+    },
+    {
+      "name": "Goals 360px EN · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Book an appointment"
+    },
+    {
+      "name": "Goals 360px EN · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 360px EN · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 360px EN · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Ask about [service] in Glendora. It includes [what's include"
+    },
+    {
+      "name": "Goals 360px EN · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px EN · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px EN · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px ES · selector shows Conseguir clientes,Mostrar mi trabajo,Darme a conocer: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "104.3 × 51 px, 13px text"
+    },
+    {
+      "name": "Goals 360px ES · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Preséntese"
+    },
+    {
+      "name": "Goals 360px ES · tap \"Conseguir clientes\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Destaque un servicio · “Servicios locales: díganos qué necesita.” · Pida su cotización"
+    },
+    {
+      "name": "Goals 360px ES · tap \"Mostrar mi trabajo\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Un trabajo terminado · “Vea el trabajo antes de agendar.” · Pida ver más de nuestro trabajo"
+    },
+    {
+      "name": "Goals 360px ES · tap \"Darme a conocer\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Quién está detrás del negocio · “Hola, vecinos. Mucho gusto.” · Síganos para más consejos"
+    },
+    {
+      "name": "Goals 360px ES · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px ES · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Semana 1 actualizada. Su texto no cambia."
+    },
+    {
+      "name": "Goals 360px ES · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Agende su cita"
+    },
+    {
+      "name": "Goals 360px ES · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 360px ES · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 360px ES · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Pregunte por [servicio] en Glendora. Incluye [qué incluye]. "
+    },
+    {
+      "name": "Goals 360px ES · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px ES · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 360px ES · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px EN · selector shows Sell now,Show proof,Build brand: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "117.9 × 48 px, 13px text"
+    },
+    {
+      "name": "Goals 412px EN · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Introduce yourself"
+    },
+    {
+      "name": "Goals 412px EN · tap \"Sell now\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Spotlight one service · “Local services: tell us what you need.” · Ask for your quote"
+    },
+    {
+      "name": "Goals 412px EN · tap \"Show proof\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "One finished job · “See the work before you book.” · Ask to see more of our work"
+    },
+    {
+      "name": "Goals 412px EN · tap \"Build brand\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Who's behind the business · “Hi, neighbors. Nice to meet you.” · Follow for more tips"
+    },
+    {
+      "name": "Goals 412px EN · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px EN · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Week 1 updated. What you typed stays."
+    },
+    {
+      "name": "Goals 412px EN · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Book an appointment"
+    },
+    {
+      "name": "Goals 412px EN · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 412px EN · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 412px EN · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Ask about [service] in Glendora. It includes [what's include"
+    },
+    {
+      "name": "Goals 412px EN · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px EN · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px EN · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px ES · selector shows Conseguir clientes,Mostrar mi trabajo,Darme a conocer: none picked, 3 equal columns, taps ≥ 48 px tall, labels fit, above the tabs on the first screen, no sideways scroll",
+      "pass": true,
+      "info": "117.9 × 51 px, 13px text"
+    },
+    {
+      "name": "Goals 412px ES · before picking a goal: Week 1 is the general plan, the usual headline and CTA, the \"optional\" hint",
+      "pass": true,
+      "info": "Preséntese"
+    },
+    {
+      "name": "Goals 412px ES · tap \"Conseguir clientes\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Destaque un servicio · “Servicios locales: díganos qué necesita.” · Pida su cotización"
+    },
+    {
+      "name": "Goals 412px ES · tap \"Mostrar mi trabajo\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Un trabajo terminado · “Vea el trabajo antes de agendar.” · Pida ver más de nuestro trabajo"
+    },
+    {
+      "name": "Goals 412px ES · tap \"Darme a conocer\": Week 1 has its own 7 ideas, headline and CTA switch to its suggestions, the graphics redraw",
+      "pass": true,
+      "info": "Quién está detrás del negocio · “Hola, vecinos. Mucho gusto.” · Síganos para más consejos"
+    },
+    {
+      "name": "Goals 412px ES · the three goals give three different weeks, none the general plan",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px ES · after typing a headline, switching goal keeps it (CTA and Week 1 still follow the goal)",
+      "pass": true,
+      "info": "Semana 1 actualizada. Su texto no cambia."
+    },
+    {
+      "name": "Goals 412px ES · “Another idea” for the CTA cycles through the goal's own suggestions",
+      "pass": true,
+      "info": "Agende su cita"
+    },
+    {
+      "name": "Goals 412px ES · Save image (post) with a goal: real 1080 × 1350 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-post-editorial.png 1080×1350"
+    },
+    {
+      "name": "Goals 412px ES · Save image (story) with a goal: real 1080 × 1920 PNG, same file name as before",
+      "pass": true,
+      "info": "bright-path-cleaning-story-editorial.png 1080×1920"
+    },
+    {
+      "name": "Goals 412px ES · Week 1 “Copy caption” copies the Day 1 caption of the chosen goal",
+      "pass": true,
+      "info": "Pregunte por [servicio] en Glendora. Incluye [qué incluye]. "
+    },
+    {
+      "name": "Goals 412px ES · after reload: the goal, its Week 1, the typed headline and the chosen CTA are all still there",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px ES · tapping the chosen goal again goes back to the general plan and keeps the typed headline",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals 412px ES · no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Goals · with “Show proof” picked, a photo upload is detected and drawn in Luxury, and the story still saves 1080 × 1920",
+      "pass": true,
+      "info": "proof/photo 1080×1920"
+    },
+    {
+      "name": "Goals · with a goal picked, the before & after post (Show proof, day 2) saves a real 1080 × 1350 PNG",
+      "pass": true,
+      "info": "arroyo-yard-care-before-after.png 1080×1350"
+    },
+    {
+      "name": "Goals · uploads with a goal: no page errors, no outside requests",
+      "pass": true,
+      "info": ""
+    },
+    {
+      "name": "Legacy data · a kit saved before goals opens with no goal picked and the general Week 1",
+      "pass": true,
+      "info": "Limpieza con atención a cada detalle."
     },
     {
       "name": "Upload photo-interior.jpg · detected as photo, Luxury preview changes, story still saves 1080 × 1920",
@@ -363,7 +853,7 @@
     {
       "name": "Timing · Luxury redraw (post + story + thumbnail) costs no more than 2× the slowest existing style",
       "pass": true,
-      "info": "ms: editorial 4.2, poster 4.0, grid 8.4, luxury 8.7"
+      "info": "ms: editorial 5.1, poster 4.7, grid 9.2, luxury 9.3"
     }
   ]
 }
