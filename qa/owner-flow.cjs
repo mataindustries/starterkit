@@ -21,7 +21,7 @@ const outDir = fs.mkdtempSync(path.join(os.tmpdir(), 'nc-owner-flow-'));
 const check = (n, pass, info = '') => { results.push({ device: deviceName, n, pass: !!pass, info }); console.log(`${pass ? '✓' : '✗'} [${deviceName}] ${n}${pass || !info ? '' : '  (' + info + ')'}`); };
 const pngDims = f => { const b = fs.readFileSync(f); return b.subarray(0, 8).toString('hex') === '89504e470d0a1a0a' ? [b.readUInt32BE(16), b.readUInt32BE(20)] : null; };
   const browser = await chromium.launch();
-  const ctx = await browser.newContext({ ...devices[deviceName], ignoreHTTPSErrors: true, acceptDownloads: true });
+  const ctx = await browser.newContext({ ...devices[deviceName], acceptDownloads: true });
   await ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: base }).catch(() => {});
   const page = await ctx.newPage(); const errors = [], external = [];
   page.on('pageerror', e => errors.push(e.message));

@@ -35,7 +35,7 @@ const scenarios = {
   let failed = 0;
   const b = await chromium.launch();
   for (const [name, sc] of Object.entries(scenarios)) {
-    const ctx = await b.newContext({ ...devices['Pixel 7'], ignoreHTTPSErrors: true, ...(sc.ctx || {}) });
+    const ctx = await b.newContext({ ...devices['Pixel 7'], ...(sc.ctx || {}) });
     if (sc.init) await ctx.addInitScript(sc.init);
     const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
